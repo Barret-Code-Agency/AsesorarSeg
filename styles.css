@@ -8,6 +8,8 @@
     --gris-marca: #828282;
     --negro-marca: black;
     --blanco: white;
+    --texto-ok: #7ee2a0;
+    --texto-error: #ff8a80;
     --text-p: #424242;
 
     /* Alias usados en el resto del CSS (antes no estaban definidos y los
@@ -1704,8 +1706,8 @@ header img {
 .contact-form .cf-consent input { flex: none; width: 1.25rem; height: 1.25rem; min-height: 0; margin: 0.1rem 0 0; padding: 0; accent-color: var(--naranja-marca); }
 .cf-consent a { color: var(--naranja-marca); text-decoration: underline; }
 .cf-status { grid-column: 1 / -1; margin: 0; min-height: 1.2em; font-size: 0.95rem; text-align: left; }
-.cf-status.ok { color: #7ee2a0; }
-.cf-status.error { color: #ff8a80; }
+.contact-panel .modal-content .cf-status.ok { color: var(--texto-ok); }
+.contact-panel .modal-content .cf-status.error { color: var(--texto-error); }
 .cf-alt { grid-column: 1 / -1; margin: 0; font-size: 0.85rem; color: #bdbdbd; text-align: left; }
 .cf-alt a { color: var(--naranja-marca); }
 @media (max-width: 600px) { .contact-form { grid-template-columns: 1fr; } }
