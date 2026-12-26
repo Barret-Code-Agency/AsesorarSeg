@@ -1700,6 +1700,9 @@ header img {
 .cf-field { display: flex; flex-direction: column; gap: 0.3rem; font-size: 0.9rem; color: #e6e6e6; }
 .cf-field > span { font-weight: 600; }
 .cf-field.full { grid-column: 1 / -1; }
+.cf-consent { grid-column: 1 / -1; display: flex; align-items: flex-start; gap: 0.6rem; font-size: 0.9rem; line-height: 1.45; text-align: left; color: var(--blanco); cursor: pointer; }
+.contact-form .cf-consent input { flex: none; width: 1.25rem; height: 1.25rem; min-height: 0; margin: 0.1rem 0 0; padding: 0; accent-color: var(--naranja-marca); }
+.cf-consent a { color: var(--naranja-marca); text-decoration: underline; }
 .cf-status { grid-column: 1 / -1; margin: 0; min-height: 1.2em; font-size: 0.95rem; text-align: left; }
 .cf-status.ok { color: #7ee2a0; }
 .cf-status.error { color: #ff8a80; }

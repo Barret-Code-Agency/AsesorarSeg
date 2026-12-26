@@ -9,6 +9,8 @@
     --negro-marca: black;
     --blanco: white;
     --text-p: #424242;
+    --texto-ok: #1b6e3a;
+    --texto-error: #b3261e;
 
     /* fuente */
     --font-family: "TikTok Sans", sans-serif;
@@ -698,14 +700,17 @@ header img {
         height: 30px;
     }
 /* ---------- Formulario con etiquetas visibles (accesibilidad) ---------- */
-.contact-panel .modal-content, .contact-panel .modal-content p { color: #e6e6e6; }
-.cf-field { display: flex; flex-direction: column; gap: 0.3rem; font-size: 0.9rem; color: #e6e6e6; }
+.contact-panel .modal-content, .contact-panel .modal-content p { color: var(--text-p); }
+.cf-field { display: flex; flex-direction: column; gap: 0.3rem; font-size: 0.9rem; color: var(--text-p); }
 .cf-field > span { font-weight: 600; }
 .cf-field.full { grid-column: 1 / -1; }
+.cf-consent { grid-column: 1 / -1; display: flex; align-items: flex-start; gap: 0.6rem; font-size: 0.9rem; line-height: 1.45; text-align: left; color: var(--text-p); cursor: pointer; }
+.contact-form .cf-consent input { flex: none; width: 1.25rem; height: 1.25rem; min-height: 0; margin: 0.1rem 0 0; padding: 0; accent-color: var(--naranja-marca); }
+.cf-consent a { color: inherit; font-weight: 600; text-decoration: underline; }
 .cf-status { grid-column: 1 / -1; margin: 0; min-height: 1.2em; font-size: 0.95rem; text-align: left; }
-.cf-status.ok { color: #7ee2a0; }
-.cf-status.error { color: #ff8a80; }
-.cf-alt { grid-column: 1 / -1; margin: 0; font-size: 0.85rem; color: #bdbdbd; text-align: left; }
+.contact-panel .modal-content .cf-status.ok { color: var(--texto-ok); }
+.contact-panel .modal-content .cf-status.error { color: var(--texto-error); }
+.cf-alt { grid-column: 1 / -1; margin: 0; font-size: 0.85rem; text-align: left; }
 .cf-alt a { color: var(--naranja-marca); }
 /* ---------- CTA al final de cada servicio y de Nosotros ---------- */
 .cta-final {

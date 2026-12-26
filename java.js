@@ -350,11 +350,11 @@
     event.preventDefault();
     const status0 = this.querySelector('.cf-status');
     if (status0) { status0.textContent = ""; status0.classList.remove('ok', 'error'); }
-    const faltante = [...this.querySelectorAll('[required]')].find((el) => !el.value.trim() || (el.type === 'email' && !el.checkValidity()));
+    const faltante = [...this.querySelectorAll('[required]')].find((el) => !el.value.trim() || !el.checkValidity());
     if (faltante) {
       faltante.focus();
       if (status0) {
-        status0.textContent = faltante.type === 'email' && faltante.value ? "Revisá el email: no parece válido." : "Completá " + (faltante.closest('label')?.querySelector('span')?.textContent.toLowerCase() || "el campo") + ".";
+        status0.textContent = faltante.type === 'checkbox' ? "Para enviar la consulta, marcá que leíste la política de privacidad y aceptás el uso de tus datos." : faltante.type === 'email' && faltante.value ? "Revisá el email: no parece válido." : "Completá " + (faltante.closest('label')?.querySelector('span')?.textContent.toLowerCase() || "el campo") + ".";
         status0.classList.add('error');
       }
       return;
